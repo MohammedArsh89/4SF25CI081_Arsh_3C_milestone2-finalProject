@@ -42,15 +42,3 @@ The source CSV is downloaded automatically by the notebook if it is not present.
 
 ## Engineered features
 `Days_Since_Update`, `Update_Year`, `Update_Month`, `Update_Weekday`, `Size_Band`, `Install_Tier`, `Review_Install_Ratio`, `Popularity_Log`, `Review_Volume_Band`, `Monetization`, and `Rating_Band`.
-
-## Notes and limitations
-Install counts are represented as ranges in the source, so parsed values are approximate. Review/install ratio is an approximate intensity measure, not a conversion rate. Missing values are retained where appropriate rather than guessed. Correlation does not imply causation.
-
-## GitHub submission reminder
-Create a **public** repository named exactly using your instructor's convention:
-
-`USN_SECTION`
-
-Example: `4SF35CI223_3C`
-
-Before submitting, verify that the repository contains the notebook, README, requirements, original CSV, and processed CSV. The original CSV is not embedded in this starter ZIP because this environment could not retrieve external files; run `download_dataset.py` with internet access and upload the resulting CSV.
